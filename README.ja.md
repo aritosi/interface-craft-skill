@@ -46,10 +46,10 @@ Web・デスクトップアプリのほか、iOS・Android・Flutter のプロ�
 git clone https://github.com/aritosi/interface-craft-skill.git
 cd interface-craft-skill
 mkdir -p ~/.agents/skills
-ln -s "$PWD" ~/.agents/skills/ui-engineering
+ln -s "$PWD" ~/.agents/skills/interface-craft-skill
 ```
 
-別のディレクトリを使うアシスタントでは、最後のコマンドのリンク先を変更してください。たとえば Claude Code では `~/.claude/skills/ui-engineering` を使えます。先に親ディレクトリが存在することを確認し、新しいセッションを開いてください。プロジェクト名は Interface Craft ですが、スキル名は `ui-engineering` のままです。
+別のディレクトリを使うアシスタントでは、最後のコマンドのリンク先を変更してください。たとえば Claude Code では `~/.claude/skills/interface-craft-skill` を使えます。先に親ディレクトリが存在することを確認し、新しいセッションを開いてください。
 
 > [!TIP]
 > 同じ名前のディレクトリやリンクがすでにある場合は、置き換える前に内容を確認してください。
@@ -58,7 +58,7 @@ ln -s "$PWD" ~/.agents/skills/ui-engineering
 
 プロジェクトで skills 対応のコーディングアシスタントを開き、依頼を伝えます。たとえば：
 
-> Interface Craft（ui-engineering）を使って、このページのレイアウトと情報の見せ方を改善してください。既存の機能と全体の雰囲気は保ってください。
+> interface-craft-skillを使って、このページのレイアウトと情報の見せ方を改善してください。既存の機能と全体の雰囲気は保ってください。
 
 具体的な問題から始めることもできます。
 
@@ -172,7 +172,7 @@ API や実装上の注意点は [プラットフォームガイド](references/p
 <details>
 <summary><strong>アンインストールするには？</strong></summary>
 
-インストール時に作成した `ui-engineering` のシンボリックリンクを削除してください。生成したプロジェクト文書が不要なら、それらも削除できます。コードの変更はバージョン管理やバックアップから戻してください。
+インストール時に作成した `interface-craft-skill` のシンボリックリンクを削除してください。生成したプロジェクト文書が不要なら、それらも削除できます。コードの変更はバージョン管理やバックアップから戻してください。
 
 </details>
 

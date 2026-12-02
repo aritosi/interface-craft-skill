@@ -46,10 +46,10 @@ Clone the repository and link it to the skills directory used by your coding ass
 git clone https://github.com/aritosi/interface-craft-skill.git
 cd interface-craft-skill
 mkdir -p ~/.agents/skills
-ln -s "$PWD" ~/.agents/skills/ui-engineering
+ln -s "$PWD" ~/.agents/skills/interface-craft-skill
 ```
 
-If your assistant uses a different directory, change the destination in the last command. For example, Claude Code can use `~/.claude/skills/ui-engineering`; make sure its parent directory exists first. Start a new session to use the skill. The project is called Interface Craft; its skill name remains `ui-engineering`.
+If your assistant uses a different directory, change the destination in the last command. For example, Claude Code can use `~/.claude/skills/interface-craft-skill`; make sure its parent directory exists first. Start a new session to use the skill.
 
 > [!TIP]
 > If a directory or link with that name already exists, check it before replacing it.
@@ -58,7 +58,7 @@ If your assistant uses a different directory, change the destination in the last
 
 Open a skills-enabled coding assistant in your project and describe the task. For example:
 
-> Use Interface Craft (ui-engineering) to improve this page's layout and visual hierarchy while keeping its existing features and overall style.
+> Use interface-craft-skill to improve this page's layout and visual hierarchy while keeping its existing features and overall style.
 
 You can also start with a specific problem:
 
@@ -172,7 +172,7 @@ The included Python scripts process files locally and do not require a network c
 <details>
 <summary><strong>How do I uninstall it?</strong></summary>
 
-Remove the `ui-engineering` symlink created during installation. If you generated project documents, remove those you no longer need. Restore code changes through version control or another backup.
+Remove the `interface-craft-skill` symlink created during installation. If you generated project documents, remove those you no longer need. Restore code changes through version control or another backup.
 
 </details>
 

@@ -12,7 +12,7 @@
 ## 常用命令
 
 ```bash
-python ~/.agents/skills/ui-engineering/scripts/audit_ui.py . --fail-on high
-python ~/.agents/skills/ui-engineering/scripts/check_contrast.py --palette <tokens.json> --on "#ffffff"
-python ~/.agents/skills/ui-engineering/scripts/motion_tool.py check --tokens <tokens.css>
+python ~/.agents/skills/interface-craft-skill/scripts/audit_ui.py . --fail-on high
+python ~/.agents/skills/interface-craft-skill/scripts/check_contrast.py --palette <tokens.json> --on "#ffffff"
+python ~/.agents/skills/interface-craft-skill/scripts/motion_tool.py check --tokens <tokens.css>
 ```

@@ -1,5 +1,5 @@
 ---
-name: ui-engineering
+name: interface-craft-skill
 description: 前端 / 应用 / 程序的设计工程规范：在现有项目上做 UI 与动效改造、共享元素转场、交互审计、设计系统与 token 维护、跨平台实现选型、消除模板化 AI 设计。用于“页面跳变/闪烁/卡顿/操作割裂”“动效怎么做”“统一设计风格”“UI 审计/走查”“选动效库”“Web/React/Vue/Svelte/iOS/Android/Flutter 转场实现”等任务；新建单个页面纯视觉美化优先用 frontend-design。
 ---
 

@@ -49,10 +49,10 @@
 git clone https://github.com/aritosi/interface-craft-skill.git
 cd interface-craft-skill
 mkdir -p ~/.agents/skills
-ln -s "$PWD" ~/.agents/skills/ui-engineering
+ln -s "$PWD" ~/.agents/skills/interface-craft-skill
 ```
 
-如果你的助手使用其他目录，将最后一行的目标路径替换为对应目录。例如，Claude Code 可使用 `~/.claude/skills/ui-engineering`；请先确保其父目录存在。重新打开会话后，即可使用这个 skill。项目名称是 Interface Craft，skill 的调用名称仍为 `ui-engineering`。
+如果你的助手使用其他目录，将最后一行的目标路径替换为对应目录。例如，Claude Code 可使用 `~/.claude/skills/interface-craft-skill`；请先确保其父目录存在。重新打开会话后，即可使用这个 skill。
 
 > [!TIP]
 > 如果目标位置已经存在同名目录或链接，先检查它指向哪里，再决定是否替换。
@@ -61,7 +61,7 @@ ln -s "$PWD" ~/.agents/skills/ui-engineering
 
 在项目目录中打开支持 skills 的 AI 编程助手，然后直接描述你的需求。例如：
 
-> 使用 Interface Craft（ui-engineering），帮我优化这个页面的布局和视觉层级，保留现有功能和整体风格。
+> 使用 interface-craft-skill，帮我优化这个页面的布局和视觉层级，保留现有功能和整体风格。
 
 也可以从一个具体问题开始：
 
@@ -173,7 +173,7 @@ Skill 的工作原则是保留现有功能、业务逻辑和数据结构，并�
 <details>
 <summary><strong>如何卸载？</strong></summary>
 
-删除安装时创建的 `ui-engineering` 软链接即可。如果曾运行文档生成工具，可以按需删除它在项目中创建的文件。项目代码的改动需要通过版本控制或其他备份方式恢复。
+删除安装时创建的 `interface-craft-skill` 软链接即可。如果曾运行文档生成工具，可以按需删除它在项目中创建的文件。项目代码的改动需要通过版本控制或其他备份方式恢复。
 
 </details>
 

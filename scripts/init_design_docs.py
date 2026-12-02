@@ -50,7 +50,7 @@ def render_resources(today: str) -> str:
     lines = [
         "# 设计参考资源库",
         "",
-        f"> 生成于 {today} · 来源：ui-engineering skill · 数据更新：{data.get('updated', '?')}",
+        f"> 生成于 {today} · 来源：interface-craft-skill skill · 数据更新：{data.get('updated', '?')}",
         "> 按任务查表，不做全站扫描；优先官方文档与真实上线产品。",
         "",
     ]
