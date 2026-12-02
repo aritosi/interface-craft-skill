@@ -66,10 +66,10 @@ Scripts can answer *how many, where, and by how much*. The model answers *what i
 
 | Stage | Input | Output | Stop condition |
 |---|---|---|---|
-| **01 Audit** | Codebase, `DESIGN.md`, existing tokens | Up to 10 prioritized items: location, cause, approach, cost, risk | A reproducible problem list |
-| **02 Research** | Problem type, platform | 2–4 sources, 3–5 real products, adaptation plan | The plan fits the current stack |
-| **03 Implement** | An approved plan | Token convergence, one change at a time, verified individually | Each item passes visual and interaction checks |
-| **04 Verify** | The real runtime | Acceptance checklist, evidence, known gaps | Function, motion, fallbacks, and regression all pass |
+| **01&nbsp;Audit** | Codebase, `DESIGN.md`, existing tokens | Up to 10 prioritized items: location, cause, approach, cost, risk | A reproducible problem list |
+| **02&nbsp;Research** | Problem type, platform | 2–4 sources, 3–5 real products, adaptation plan | The plan fits the current stack |
+| **03&nbsp;Implement** | An approved plan | Token convergence, one change at a time, verified individually | Each item passes visual and interaction checks |
+| **04&nbsp;Verify** | The real runtime | Acceptance checklist, evidence, known gaps | Function, motion, fallbacks, and regression all pass |
 
 Every stage follows the same rules: **no aimless full-site scanning, no global visual changes before confirmation, and a "next step" is never executed automatically.**
 
