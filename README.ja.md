@@ -374,7 +374,7 @@ skills ディレクトリのシンボリックリンクを削除します。プ�
 ---
 
 <p align="center">
-  <a href="https://x.com/arito_si"><img src="https://img.shields.io/badge/X-@arito_si-0B1220?style=for-the-badge&logo=x&logoColor=white" alt="X / Twitter: @arito_si"></a>
+  <a href="https://x.com/arito_si"><img src="https://img.shields.io/badge/X-%40arito__si-0B1220?style=flat-square&logo=x&logoColor=white" height="26" alt="X / Twitter: @arito_si"></a>
 </p>
 
 <p align="center">
