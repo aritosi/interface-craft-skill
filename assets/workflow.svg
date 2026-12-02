@@ -1,4 +1,4 @@
-<svg width="1200" height="320" viewBox="0 0 1200 320" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Workflow: audit, research, implement, verify">
+<svg width="1200" height="334" viewBox="0 0 1200 334" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Workflow: audit, research, implement, verify">
   <defs>
     <linearGradient id="wbg" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
       <stop stop-color="#080B11"/>
@@ -14,11 +14,11 @@
       <stop offset="1" stop-color="#3ED6C4" stop-opacity="0.25"/>
     </linearGradient>
   </defs>
-  <rect width="1200" height="320" rx="24" fill="url(#wbg)"/>
-  <rect width="1200" height="320" rx="24" fill="url(#wglow)"/>
+  <rect width="1200" height="334" rx="24" fill="url(#wbg)"/>
+  <rect width="1200" height="334" rx="24" fill="url(#wglow)"/>
 
   <text x="64" y="64" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="11" letter-spacing="2.4" fill="#7C8AA0">WORKFLOW</text>
-  <text x="64" y="92" font-family="'Inter','SF Pro Display','Helvetica Neue',Arial,sans-serif" font-size="15" fill="#5E6B80">Deterministic measurement first. Every design decision leaves a record.</text>
+  <text x="64" y="92" font-family="'Inter','SF Pro Display','Helvetica Neue',Arial,sans-serif" font-size="17" fill="#5E6B80">Deterministic measurement first. Every design decision leaves a record.</text>
 
   <line x1="96" y1="142" x2="912" y2="142" stroke="url(#rail)" stroke-width="1.5"/>
 
@@ -27,44 +27,44 @@
     <circle cx="96" cy="142" r="7" fill="#0B1220" stroke="#5B8CFF" stroke-width="2"/>
     <circle cx="96" cy="142" r="2.5" fill="#5B8CFF"/>
     <text x="96" y="124" text-anchor="middle" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="10" fill="#5B8CFF">01</text>
-    <text x="96" y="184" font-size="19" font-weight="600" fill="#E9EEF6">Audit</text>
-    <text x="96" y="210" font-size="13" fill="#7C8AA0">Scan CSS/TSX for layout</text>
-    <text x="96" y="228" font-size="13" fill="#7C8AA0">transitions, token drift,</text>
-    <text x="96" y="246" font-size="13" fill="#7C8AA0">a11y gaps.</text>
-    <rect x="96" y="264" width="150" height="26" rx="13" fill="#5B8CFF" fill-opacity="0.08" stroke="#5B8CFF" stroke-opacity="0.22"/>
-    <text x="110" y="281" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="10" fill="#8FB0FF">findings + top 10</text>
+    <text x="96" y="184" font-size="22" font-weight="600" fill="#E9EEF6">Audit</text>
+    <text x="96" y="214" font-size="15" fill="#7C8AA0">Scan CSS/TSX for layout</text>
+    <text x="96" y="234" font-size="15" fill="#7C8AA0">transitions, token drift,</text>
+    <text x="96" y="254" font-size="15" fill="#7C8AA0">a11y gaps.</text>
+    <rect x="96" y="274" width="150" height="28" rx="14" fill="#5B8CFF" fill-opacity="0.08" stroke="#5B8CFF" stroke-opacity="0.22"/>
+    <text x="110" y="292" font-family="\'JetBrains Mono\',\'SF Mono\',Menlo,monospace" font-size="11" fill="#8FB0FF">findings + top 10</text>
 
     <!-- 02 -->
     <circle cx="368" cy="142" r="7" fill="#0B1220" stroke="#5B8CFF" stroke-width="2"/>
     <circle cx="368" cy="142" r="2.5" fill="#5B8CFF"/>
     <text x="368" y="124" text-anchor="middle" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="10" fill="#5B8CFF">02</text>
-    <text x="368" y="184" font-size="19" font-weight="600" fill="#E9EEF6">Research</text>
-    <text x="368" y="210" font-size="13" fill="#7C8AA0">2–4 sources per problem,</text>
-    <text x="368" y="228" font-size="13" fill="#7C8AA0">real products over concept</text>
-    <text x="368" y="246" font-size="13" fill="#7C8AA0">shots.</text>
-    <rect x="368" y="264" width="138" height="26" rx="13" fill="#5B8CFF" fill-opacity="0.08" stroke="#5B8CFF" stroke-opacity="0.22"/>
-    <text x="382" y="281" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="10" fill="#8FB0FF">references + cost</text>
+    <text x="368" y="184" font-size="22" font-weight="600" fill="#E9EEF6">Research</text>
+    <text x="368" y="214" font-size="15" fill="#7C8AA0">2–4 sources per problem,</text>
+    <text x="368" y="234" font-size="15" fill="#7C8AA0">real products over concept</text>
+    <text x="368" y="254" font-size="15" fill="#7C8AA0">shots.</text>
+    <rect x="368" y="274" width="138" height="28" rx="14" fill="#5B8CFF" fill-opacity="0.08" stroke="#5B8CFF" stroke-opacity="0.22"/>
+    <text x="382" y="292" font-family="\'JetBrains Mono\',\'SF Mono\',Menlo,monospace" font-size="11" fill="#8FB0FF">references + cost</text>
 
     <!-- 03 -->
     <circle cx="640" cy="142" r="7" fill="#0B1220" stroke="#5B8CFF" stroke-width="2"/>
     <circle cx="640" cy="142" r="2.5" fill="#5B8CFF"/>
     <text x="640" y="124" text-anchor="middle" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="10" fill="#5B8CFF">03</text>
-    <text x="640" y="184" font-size="19" font-weight="600" fill="#E9EEF6">Implement</text>
-    <text x="640" y="210" font-size="13" fill="#7C8AA0">Tokens first, one change at</text>
-    <text x="640" y="228" font-size="13" fill="#7C8AA0">a time, verified on the real</text>
-    <text x="640" y="246" font-size="13" fill="#7C8AA0">surface.</text>
-    <rect x="640" y="264" width="126" height="26" rx="13" fill="#5B8CFF" fill-opacity="0.08" stroke="#5B8CFF" stroke-opacity="0.22"/>
-    <text x="654" y="281" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="10" fill="#8FB0FF">scoped diff</text>
+    <text x="640" y="184" font-size="22" font-weight="600" fill="#E9EEF6">Implement</text>
+    <text x="640" y="214" font-size="15" fill="#7C8AA0">Tokens first, one change at</text>
+    <text x="640" y="234" font-size="15" fill="#7C8AA0">a time, verified on the real</text>
+    <text x="640" y="254" font-size="15" fill="#7C8AA0">surface.</text>
+    <rect x="640" y="274" width="126" height="28" rx="14" fill="#5B8CFF" fill-opacity="0.08" stroke="#5B8CFF" stroke-opacity="0.22"/>
+    <text x="654" y="292" font-family="\'JetBrains Mono\',\'SF Mono\',Menlo,monospace" font-size="11" fill="#8FB0FF">scoped diff</text>
 
     <!-- 04 -->
     <circle cx="912" cy="142" r="7" fill="#0B1220" stroke="#3ED6C4" stroke-width="2"/>
     <circle cx="912" cy="142" r="2.5" fill="#3ED6C4"/>
     <text x="912" y="124" text-anchor="middle" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="10" fill="#3ED6C4">04</text>
-    <text x="912" y="184" font-size="19" font-weight="600" fill="#E9EEF6">Verify</text>
-    <text x="912" y="210" font-size="13" fill="#7C8AA0">Motion, reduced-motion,</text>
-    <text x="912" y="228" font-size="13" fill="#7C8AA0">dark mode, edge cases,</text>
-    <text x="912" y="246" font-size="13" fill="#7C8AA0">regression.</text>
-    <rect x="912" y="264" width="158" height="26" rx="13" fill="#3ED6C4" fill-opacity="0.08" stroke="#3ED6C4" stroke-opacity="0.22"/>
-    <text x="926" y="281" font-family="'JetBrains Mono','SF Mono',Menlo,monospace" font-size="10" fill="#7FE3D6">evidence + leftovers</text>
+    <text x="912" y="184" font-size="22" font-weight="600" fill="#E9EEF6">Verify</text>
+    <text x="912" y="214" font-size="15" fill="#7C8AA0">Motion, reduced-motion,</text>
+    <text x="912" y="234" font-size="15" fill="#7C8AA0">dark mode, edge cases,</text>
+    <text x="912" y="254" font-size="15" fill="#7C8AA0">regression.</text>
+    <rect x="912" y="274" width="158" height="28" rx="14" fill="#3ED6C4" fill-opacity="0.08" stroke="#3ED6C4" stroke-opacity="0.22"/>
+    <text x="926" y="292" font-family="\'JetBrains Mono\',\'SF Mono\',Menlo,monospace" font-size="11" fill="#7FE3D6">evidence + leftovers</text>
   </g>
 </svg>
