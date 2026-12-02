@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/readme-cover.svg" alt="UI Engineering — a toolkit for thoughtful interfaces" width="100%">
+  <img src="assets/readme-cover.svg" alt="Interface Craft — a toolkit for thoughtful interfaces" width="100%">
 </p>
 
 <p align="center">
@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <a href="SKILL.md"><img src="https://img.shields.io/badge/skill-ui--engineering-4285F4?style=flat-square" alt="Skill: UI Engineering"></a>
+  <a href="SKILL.md"><img src="https://img.shields.io/badge/project-interface--craft-4285F4?style=flat-square" alt="Project: Interface Craft"></a>
   <a href="scripts/"><img src="https://img.shields.io/badge/Python-3.9%2B-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python 3.9 or newer"></a>
   <a href="scripts/"><img src="https://img.shields.io/badge/dependencies-0-34A853?style=flat-square" alt="No third-party dependencies"></a>
   <a href="#supported-platforms"><img src="https://img.shields.io/badge/platforms-Web%20%7C%20Mobile%20%7C%20Desktop-5F6368?style=flat-square" alt="Web, mobile and desktop"></a>
@@ -28,7 +28,7 @@
 
 A button that responds to a press, a smooth transition between pages, text that remains readable in dark mode: these details shape how a product feels to use.
 
-**UI Engineering** gives AI coding assistants practical guidance and local tools for improving an existing interface. It helps refine visuals and interactions, bring repeated styles together, and choose an implementation that fits your project.
+**Interface Craft** gives AI coding assistants practical guidance and local tools for improving an existing interface. It helps refine visuals and interactions, bring repeated styles together, and choose an implementation that fits your project.
 
 Use it with web and desktop apps, or iOS, Android, and Flutter projects. Describe what you want in plain language, or run the Python tools on their own.
 
@@ -49,7 +49,7 @@ mkdir -p ~/.agents/skills
 ln -s "$PWD" ~/.agents/skills/ui-engineering
 ```
 
-If your assistant uses a different directory, change the destination in the last command. For example, Claude Code can use `~/.claude/skills/ui-engineering`; make sure its parent directory exists first. Start a new session to use the skill.
+If your assistant uses a different directory, change the destination in the last command. For example, Claude Code can use `~/.claude/skills/ui-engineering`; make sure its parent directory exists first. Start a new session to use the skill. The project is called Interface Craft; its skill name remains `ui-engineering`.
 
 > [!TIP]
 > If a directory or link with that name already exists, check it before replacing it.
@@ -58,7 +58,7 @@ If your assistant uses a different directory, change the destination in the last
 
 Open a skills-enabled coding assistant in your project and describe the task. For example:
 
-> Use ui-engineering to improve this page's layout and visual hierarchy while keeping its existing features and overall style.
+> Use Interface Craft (ui-engineering) to improve this page's layout and visual hierarchy while keeping its existing features and overall style.
 
 You can also start with a specific problem:
 

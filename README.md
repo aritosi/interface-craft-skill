@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/readme-cover.svg" alt="UI Engineering — 更好的界面，从细节开始" width="100%">
+  <img src="assets/readme-cover.svg" alt="Interface Craft — 更好的界面，从细节开始" width="100%">
 </p>
 
 <p align="center">
@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <a href="SKILL.md"><img src="https://img.shields.io/badge/skill-ui--engineering-4285F4?style=flat-square" alt="Skill: UI Engineering"></a>
+  <a href="SKILL.md"><img src="https://img.shields.io/badge/project-interface--craft-4285F4?style=flat-square" alt="Project: Interface Craft"></a>
   <a href="scripts/"><img src="https://img.shields.io/badge/Python-3.9%2B-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python 3.9 or newer"></a>
   <a href="scripts/"><img src="https://img.shields.io/badge/dependencies-0-34A853?style=flat-square" alt="No third-party dependencies"></a>
   <a href="#支持的平台"><img src="https://img.shields.io/badge/platforms-Web%20%7C%20Mobile%20%7C%20Desktop-5F6368?style=flat-square" alt="Web, mobile and desktop"></a>
@@ -31,7 +31,7 @@
 
 按钮点下去是否有回应，页面切换是否连贯，深色模式下的文字是否清晰——这些细节共同决定了产品的使用体验。
 
-**UI Engineering** 为 AI 编程助手提供一套界面开发指南和本地工具。它帮助你在已有项目上改进视觉、交互和动效，整理重复的样式，并根据项目使用的技术选择合适的实现方式。
+**Interface Craft** 为 AI 编程助手提供一套界面开发指南和本地工具。它帮助你在已有项目上改进视觉、交互和动效，整理重复的样式，并根据项目使用的技术选择合适的实现方式。
 
 适用于 Web、桌面应用，以及 iOS、Android 和 Flutter 项目。你可以用自然语言描述需求，也可以单独使用附带的 Python 工具。
 
@@ -52,7 +52,7 @@ mkdir -p ~/.agents/skills
 ln -s "$PWD" ~/.agents/skills/ui-engineering
 ```
 
-如果你的助手使用其他目录，将最后一行的目标路径替换为对应目录。例如，Claude Code 可使用 `~/.claude/skills/ui-engineering`；请先确保其父目录存在。重新打开会话后，即可使用这个 skill。
+如果你的助手使用其他目录，将最后一行的目标路径替换为对应目录。例如，Claude Code 可使用 `~/.claude/skills/ui-engineering`；请先确保其父目录存在。重新打开会话后，即可使用这个 skill。项目名称是 Interface Craft，skill 的调用名称仍为 `ui-engineering`。
 
 > [!TIP]
 > 如果目标位置已经存在同名目录或链接，先检查它指向哪里，再决定是否替换。
@@ -61,7 +61,7 @@ ln -s "$PWD" ~/.agents/skills/ui-engineering
 
 在项目目录中打开支持 skills 的 AI 编程助手，然后直接描述你的需求。例如：
 
-> 使用 ui-engineering，帮我优化这个页面的布局和视觉层级，保留现有功能和整体风格。
+> 使用 Interface Craft（ui-engineering），帮我优化这个页面的布局和视觉层级，保留现有功能和整体风格。
 
 也可以从一个具体问题开始：
 

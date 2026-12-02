@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/readme-cover.svg" alt="UI Engineering — より使いやすいインターフェースのために" width="100%">
+  <img src="assets/readme-cover.svg" alt="Interface Craft — より使いやすいインターフェースのために" width="100%">
 </p>
 
 <p align="center">
@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <a href="SKILL.md"><img src="https://img.shields.io/badge/skill-ui--engineering-4285F4?style=flat-square" alt="Skill: UI Engineering"></a>
+  <a href="SKILL.md"><img src="https://img.shields.io/badge/project-interface--craft-4285F4?style=flat-square" alt="Project: Interface Craft"></a>
   <a href="scripts/"><img src="https://img.shields.io/badge/Python-3.9%2B-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python 3.9 or newer"></a>
   <a href="scripts/"><img src="https://img.shields.io/badge/dependencies-0-34A853?style=flat-square" alt="No third-party dependencies"></a>
   <a href="#対応プラットフォーム"><img src="https://img.shields.io/badge/platforms-Web%20%7C%20Mobile%20%7C%20Desktop-5F6368?style=flat-square" alt="Web, mobile and desktop"></a>
@@ -28,7 +28,7 @@
 
 押したときに反応するボタン、途切れのない画面遷移、ダークモードでも読みやすい文字。こうした細部が、プロダクトの使い心地をつくります。
 
-**UI Engineering** は、既存の画面を改善するためのガイドとローカルツールを AI コーディングアシスタントに提供します。見た目や操作を整え、重複したスタイルをまとめ、プロジェクトに合った実装方法を選ぶのに役立ちます。
+**Interface Craft** は、既存の画面を改善するためのガイドとローカルツールを AI コーディングアシスタントに提供します。見た目や操作を整え、重複したスタイルをまとめ、プロジェクトに合った実装方法を選ぶのに役立ちます。
 
 Web・デスクトップアプリのほか、iOS・Android・Flutter のプロジェクトに使えます。自然な言葉で依頼することも、Python ツールを単独で使うこともできます。
 
@@ -49,7 +49,7 @@ mkdir -p ~/.agents/skills
 ln -s "$PWD" ~/.agents/skills/ui-engineering
 ```
 
-別のディレクトリを使うアシスタントでは、最後のコマンドのリンク先を変更してください。たとえば Claude Code では `~/.claude/skills/ui-engineering` を使えます。先に親ディレクトリが存在することを確認し、新しいセッションを開いてください。
+別のディレクトリを使うアシスタントでは、最後のコマンドのリンク先を変更してください。たとえば Claude Code では `~/.claude/skills/ui-engineering` を使えます。先に親ディレクトリが存在することを確認し、新しいセッションを開いてください。プロジェクト名は Interface Craft ですが、スキル名は `ui-engineering` のままです。
 
 > [!TIP]
 > 同じ名前のディレクトリやリンクがすでにある場合は、置き換える前に内容を確認してください。
@@ -58,7 +58,7 @@ ln -s "$PWD" ~/.agents/skills/ui-engineering
 
 プロジェクトで skills 対応のコーディングアシスタントを開き、依頼を伝えます。たとえば：
 
-> ui-engineering を使って、このページのレイアウトと情報の見せ方を改善してください。既存の機能と全体の雰囲気は保ってください。
+> Interface Craft（ui-engineering）を使って、このページのレイアウトと情報の見せ方を改善してください。既存の機能と全体の雰囲気は保ってください。
 
 具体的な問題から始めることもできます。
 
